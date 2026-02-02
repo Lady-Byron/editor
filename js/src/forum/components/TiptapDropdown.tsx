@@ -136,7 +136,7 @@ export default class TiptapDropdown<T extends TiptapDropdownAttrs = TiptapDropdo
         e.preventDefault();
         this.closeDropdown();
         this.insert();
-        app.composer.editor.focus();
+        app.composer?.editor?.focus();
     }
 
     /**

@@ -17,8 +17,6 @@ const COLOR_PRESETS: string[] = [
 ];
 
 export default class ColorDropdown extends TiptapDropdown {
-    private colorPickerHandler: ((e: Event) => void) | null = null;
-
     static initAttrs(attrs: TiptapDropdownAttrs) {
         super.initAttrs(attrs);
         attrs.className = 'TiptapMenu-color ButtonGroup';

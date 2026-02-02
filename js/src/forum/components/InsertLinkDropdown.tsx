@@ -37,7 +37,12 @@ export default class InsertLinkDropdown extends TiptapDropdown {
 
     oncreate(vnode: Mithril.VnodeDOM<TiptapDropdownAttrs>) {
         super.oncreate(vnode);
-        this.$().on('shown.bs.dropdown', this.onshow.bind(this));
+        // Replace parent's shown.bs.dropdown with combined handler:
+        // 1. Populate fields (onshow) 2. Auto-focus first input
+        this.$().off('shown.bs.dropdown').on('shown.bs.dropdown', () => {
+            this.onshow();
+            this.$('.Dropdown-menu').find('input, select, textarea').first().focus().select();
+        });
     }
 
     protected getIcon(): string {
@@ -148,7 +153,7 @@ export default class InsertLinkDropdown extends TiptapDropdown {
         this.closeDropdown();
         this.menuState.setLink('');
         this.resetFields();
-        app.composer.editor.focus();
+        app.composer?.editor?.focus();
     }
 
     private resetFields(): void {

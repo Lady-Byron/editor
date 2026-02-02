@@ -62,6 +62,7 @@ app.initializers.add('lady-byron/editor', () => {
             this.menuState = null;
         }
         if (this.tiptapDriver) {
+            this.tiptapDriver.destroy();
             this.tiptapDriver = null;
         }
     });

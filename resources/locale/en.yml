@@ -30,7 +30,7 @@ lady-byron-editor:
       redo: Redo (Ctrl+Y)
       more: More
       text_align: Text Alignment
-      align_left: Align Left (Ctrl+Shift+L)
+      align_left: Align Left
       align_center: Align Center (Ctrl+Shift+E)
       align_right: Align Right (Ctrl+Shift+R)
       align_unset: Remove Alignment

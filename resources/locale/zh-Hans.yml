@@ -30,7 +30,7 @@ lady-byron-editor:
       redo: 重做 (Ctrl+Y)
       more: 更多
       text_align: 文本对齐
-      align_left: 左对齐 (Ctrl+Shift+L)
+      align_left: 左对齐
       align_center: 居中 (Ctrl+Shift+E)
       align_right: 右对齐 (Ctrl+Shift+R)
       align_unset: 取消对齐
